@@ -35,207 +35,118 @@
                 </nav>
             </div>
 
-            <!-- ============ Graphics and visualization ============ -->
-            <div class="d-block p-2 section-heading">
-                <h2> Graphics and Visualization </h2>
-            </div>
+            <div class="page-body">
 
-            <!-- Procedural Planet -->
-            <div class="d-block p-2 mt-3 about-div">
-                <div class="row">
-                    <div class="col-md-5 mb-3">
-                        <img class="img-fluid project-shot" src="./images/projects/planet-preview.gif" alt="Procedural planet rendered with atmospheric scattering">
-                        <div class="row mt-2 g-2">
-                            <div class="col-4"><img class="img-fluid project-shot" src="./images/projects/planet-orbit.jpg" alt="Procedural planet seen from orbit"></div>
-                            <div class="col-4"><img class="img-fluid project-shot" src="./images/projects/planet-sunset.jpg" alt="Sunset over procedural terrain"></div>
-                            <div class="col-4"><img class="img-fluid project-shot" src="./images/projects/planet-dusk.jpg" alt="Dusk sky over procedural terrain"></div>
+                <!-- ============ Graphics ============ -->
+                <h2 class="section-heading"> Graphics </h2>
+
+                <div class="d-block p-2 mt-3 about-div">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <img class="img-fluid project-shot" src="./images/projects/planet-preview.gif" alt="Procedural planet rendered with atmospheric scattering">
                         </div>
-                    </div>
-                    <div class="col">
-                        <h2 class="blue-color"> Procedural Planet with Atmospheric Scattering </h2>
-                        <p class="project-meta"> C++ · OpenGL · GLSL · Solo project </p>
-                        <p class="about-text">
-                            A real-time planet renderer written from scratch. The planet starts as an icosahedron that is subdivided with
-                            spherical interpolation, so vertices stay evenly spread instead of pinching at the poles. Terrain comes from
-                            several layers of 3D Perlin noise, and the sky uses Bruneton and Neyret's precomputed atmospheric scattering,
-                            with single and multiple scattering precomputed on the GPU over several render passes.
-                            An origin-centred camera keeps floating-point error small near the viewer.
-                        </p>
-                        <p class="about-text">
-                            Next, I want to render dense atmospheres like Venus's, where a fixed precomputed atmosphere stops holding up.
-                        </p>
-                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/ProceduralPlanetOpenGL" target="_blank">View code</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- VolRad -->
-            <div class="d-block p-2 mt-4 about-div">
-                <div class="row">
-                    <div class="col">
-                        <h2 class="blue-color"> VolRad: Volume Rendering for Radiology </h2>
-                        <p class="project-meta"> vtk.js · TypeScript · Senior project, in progress </p>
-                        <p class="about-text">
-                            A web-based volume renderer for PET and CT scans, built with a project partner. Scans can be dragged and dropped
-                            into the viewer, which loads them into one common volume format, and transfer and opacity functions can be
-                            edited interactively. The next step is a language model that turns a radiologist's plain-language request into
-                            visualization settings, so they don't have to tune them by hand.
-                        </p>
-                        <p class="about-text">
-                            Co-supervised by Dr. Muhammad Fareed Zaffar (LUMS) and Dr. Saeed Boorboor (Electronic Visualization Lab, UIC).
-                        </p>
-                    </div>
-                    <div class="col-md-5 mb-3">
-                        <!-- SCREENSHOT NEEDED: VolRad renderer -->
-                        <div class="shot-placeholder ratio ratio-16x9">
-                            <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                        <div class="col">
+                            <h3 class="blue-color"> Procedural Planet </h3>
+                            <p class="project-meta"> C++ · OpenGL · GLSL · Solo </p>
+                            <p class="about-text">
+                                A real-time planet renderer built from scratch: an icosphere with layered Perlin-noise terrain, lit by
+                                Bruneton and Neyret's precomputed atmospheric scattering with single and multiple scattering on the GPU.
+                                Next up is dense atmospheres like Venus's, where that precomputation breaks down.
+                            </p>
+                            <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/ProceduralPlanetOpenGL" target="_blank">Code</a>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- Ray of Dawn -->
-            <div class="d-block p-2 mt-4 about-div">
-                <div class="row">
-                    <div class="col-md-5 mb-3">
-                        <!-- SCREENSHOT NEEDED: Ray of Dawn -->
-                        <div class="shot-placeholder ratio ratio-16x9">
-                            <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                <div class="d-block p-2 mt-4 about-div">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 mb-3 mb-md-0 order-md-2">
+                            <!-- SCREENSHOT NEEDED: VolRad renderer -->
+                            <div class="shot-placeholder ratio ratio-16x9">
+                                <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                            </div>
                         </div>
-                    </div>
-                    <div class="col">
-                        <h2 class="blue-color"> Ray of Dawn </h2>
-                        <p class="project-meta"> Unity · C# · CS 452 Computer Graphics </p>
-                        <p class="about-text">
-                            A story-driven adventure game set in a rainy, low-poly sci-fi city. You switch between human and cat form:
-                            as a human you wall-run and double-jump across rooftops, and as a cat you walk on beams of light to solve puzzles.
-                        </p>
-                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/Ray-of-Dawn" target="_blank">Watch the demo</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ============ Machine learning research ============ -->
-            <div class="d-block p-2 mt-5 section-heading">
-                <h2> Machine Learning Research </h2>
-            </div>
-
-            <div class="d-block p-2 mt-3 about-div">
-                <div class="row">
-                    <div class="col">
-                        <h2 class="blue-color"> FedPACE </h2>
-                        <p class="project-meta"> PyTorch · Team project, Advanced Topics in Machine Learning · Unpublished </p>
-                        <p class="about-text">
-                            A change to FedAvg for federated learning when clients hold very different data. Instead of simply averaging
-                            client updates, FedPACE uses an agreement score based on whether clients' updates point the same way, which
-                            reduces conflict between clients. I proposed the sign-agreement idea and co-designed and co-implemented the
-                            method, with experiments on CIFAR-10 and PACS.
-                        </p>
-                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/FedPACE" target="_blank">View code</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="d-block p-2 mt-4 about-div">
-                <div class="row">
-                    <div class="col">
-                        <h2 class="blue-color"> CTLS-GAN </h2>
-                        <p class="project-meta"> Federated learning · Research project · Unpublished </p>
-                        <p class="about-text">
-                            Research on poisoning federated learning with a GAN, done with my senior project partner.
-                            The two of us came up with the idea, built the whole pipeline and tested it.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="d-block p-2 mt-4 about-div">
-                <div class="row">
-                    <div class="col">
-                        <h2 class="blue-color"> Smaller ML Projects </h2>
-                        <ul class="about-text">
-                            <li>A facial recognition model, deployed with FastAPI and Hugging Face.</li>
-                            <li>A Spotify track genre classifier across 11 genres, built with scikit-learn.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ============ Games ============ -->
-            <div class="d-block p-2 mt-5 section-heading">
-                <h2> Games </h2>
-            </div>
-
-            <div class="d-block p-2 mt-3 about-div">
-                <div class="row">
-                    <div class="col">
-                        <h2 class="blue-color"> Time in Gales </h2>
-                        <p class="project-meta"> Unity · C# · Team of 5, which I led · 2024 </p>
-                        <p class="about-text">
-                            A 2.5D third-person sci-fi shooter across three eras. Enemies are driven by finite state machines on top of
-                            Unity's NavMesh, with wave spawning, boss fights, checkpoints and a heat-based weapon system.
-                        </p>
-                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/Time-in-Gales" target="_blank">Watch the demo</a>
-                    </div>
-                    <div class="col-md-5 mb-3">
-                        <!-- SCREENSHOT NEEDED: Time in Gales -->
-                        <div class="shot-placeholder ratio ratio-16x9">
-                            <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                        <div class="col order-md-1">
+                            <h3 class="blue-color"> VolRad </h3>
+                            <p class="project-meta"> vtk.js · Senior project · In progress </p>
+                            <p class="about-text">
+                                A web-based volume renderer for PET and CT scans, with drag-and-drop loading and interactive transfer
+                                function editing. We're adding a language model that turns a radiologist's plain-language request into
+                                visualization settings. Co-supervised by Dr. Muhammad Fareed Zaffar (LUMS) and Dr. Saeed Boorboor (EVL, UIC).
+                            </p>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="d-block p-2 mt-4 about-div">
-                <div class="row">
-                    <div class="col-md-5 mb-3">
-                        <!-- SCREENSHOT NEEDED: Nightingales -->
-                        <div class="shot-placeholder ratio ratio-16x9">
-                            <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                <!-- ============ Games ============ -->
+                <h2 class="section-heading mt-5"> Games </h2>
+
+                <div class="row mt-3 g-4 card-row">
+                    <div class="col-md-4">
+                        <div class="project-card h-100">
+                            <video class="project-shot" controls preload="none" playsinline poster="./images/projects/ray-of-dawn.jpg"
+                                   src="https://github.com/user-attachments/assets/ef61d136-d31c-478e-9d01-1f93b2cdc36a"></video>
+                            <h3 class="blue-color mt-3"> Ray of Dawn </h3>
+                            <p class="project-meta"> Unity · CS 452 Computer Graphics </p>
+                            <p class="about-text"> A story-driven adventure where you switch between human and cat form to parkour and solve light puzzles. </p>
                         </div>
                     </div>
-                    <div class="col">
-                        <h2 class="blue-color"> Nightingales </h2>
-                        <p class="project-meta"> Unity · C# · Solo project </p>
-                        <p class="about-text">
-                            A 2D stealth game where guards are driven by finite-state-machine AI.
-                        </p>
-                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/Nightingales" target="_blank">Watch the demo</a>
+                    <div class="col-md-4">
+                        <div class="project-card h-100">
+                            <video class="project-shot" controls preload="none" playsinline poster="./images/projects/time-in-gales.jpg"
+                                   src="https://github.com/user-attachments/assets/c76a7f75-7e55-4b57-8b86-11c72f25c605"></video>
+                            <h3 class="blue-color mt-3"> Time in Gales </h3>
+                            <p class="project-meta"> Unity · Led a team of 5 </p>
+                            <p class="about-text"> A 2.5D sci-fi shooter with state-machine enemy AI, wave spawning and boss fights. </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="project-card h-100">
+                            <video class="project-shot" controls preload="none" playsinline poster="./images/projects/nightingales.jpg"
+                                   src="https://github.com/user-attachments/assets/f001aaa1-f5a3-4198-8faf-d0f065b40385"></video>
+                            <h3 class="blue-color mt-3"> Nightingales </h3>
+                            <p class="project-meta"> Unity · Solo </p>
+                            <p class="about-text"> A 2D stealth game where guards patrol and react using state-machine AI. </p>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- ============ Systems and networking ============ -->
-            <div class="d-block p-2 mt-5 section-heading">
-                <h2> Systems and Networking </h2>
-            </div>
+                <!-- ============ Research ============ -->
+                <h2 class="section-heading mt-5"> Machine Learning Research </h2>
 
-            <div class="d-block p-2 mt-3 about-div">
-                <div class="row">
-                    <div class="col">
-                        <h2 class="blue-color"> Virtual Displays for Linux </h2>
-                        <p class="project-meta"> C · Linux DRM · In progress </p>
-                        <p class="about-text">
-                            A low-level Linux tool that lets phones and tablets act as extra monitors, by creating virtual displays
-                            through the kernel's DRM graphics interface and streaming them to the device.
-                        </p>
-                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/space-desk-for-linux" target="_blank">View code</a>
+                <div class="row mt-3 g-4 card-row">
+                    <div class="col-md-6">
+                        <div class="project-card h-100">
+                            <h3 class="blue-color"> FedPACE </h3>
+                            <p class="project-meta"> Federated learning · Team project · Unpublished </p>
+                            <p class="about-text">
+                                A FedAvg variant that weighs client updates by how much their signs agree, to reduce conflict when
+                                clients hold very different data. I proposed the sign-agreement idea and co-designed and co-implemented it.
+                            </p>
+                            <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/FedPACE" target="_blank">Code</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="project-card h-100">
+                            <h3 class="blue-color"> CTLS-GAN </h3>
+                            <p class="project-meta"> Federated learning · With my senior project partner · Unpublished </p>
+                            <p class="about-text">
+                                Research on poisoning federated learning with a GAN. We came up with the idea, built the pipeline and tested it.
+                            </p>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="d-block p-2 mt-4 mb-5 about-div">
-                <div class="row">
-                    <div class="col">
-                        <h2 class="blue-color"> Networking </h2>
-                        <ul class="about-text">
-                            <li>A link-state routing protocol.</li>
-                            <li>Fault-tolerant peer-to-peer file sharing.</li>
-                            <li>Reliable file transfer over UDP with cumulative acknowledgements.</li>
-                            <li>A client-server chat app in Python.</li>
-                        </ul>
-                    </div>
+                <!-- ============ Other ============ -->
+                <h2 class="section-heading mt-5"> Other Projects </h2>
+
+                <div class="d-block p-2 mt-3 mb-5 about-div">
+                    <ul class="about-text mb-0">
+                        <li><b>Machine learning:</b> a facial recognition model served with FastAPI and Hugging Face, and an 11-genre Spotify track classifier.</li>
+                        <li><b>Networking:</b> a link-state routing protocol, fault-tolerant peer-to-peer file sharing, and reliable transfer over UDP.</li>
+                    </ul>
                 </div>
+
             </div>
 
     </body>
