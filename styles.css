@@ -236,8 +236,6 @@ nav
 }
 .section-heading
 {
-    margin-left: 2%;
-    margin-right: 3%;
     color: #3D3D3D;
 }
 
@@ -263,4 +261,27 @@ nav
     color: #20C1BD;
     font-family: 'Work Sans', sans-serif;
     font-weight: 700;
+}
+
+.page-body
+{
+    margin-left: 2%;
+    margin-right: 3%;
+}
+
+.page-body .about-div
+{
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.project-card
+{
+    border-top: 5px solid #20C1BD;
+    padding-top: 12px;
+}
+
+.project-card .about-text
+{
+    text-align: left;
 }
