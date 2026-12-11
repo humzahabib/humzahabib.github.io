@@ -234,3 +234,33 @@ nav
     position: absolute;
     visibility: hidden;
 }
+.section-heading
+{
+    margin-left: 2%;
+    margin-right: 3%;
+    color: #3D3D3D;
+}
+
+.project-meta
+{
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #20C1BD;
+}
+
+.project-shot
+{
+    width: 100%;
+    height: auto;
+    border: 1px solid #20C1BD;
+}
+
+.shot-placeholder
+{
+    border: 2px dashed #20C1BD;
+    color: #20C1BD;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 700;
+}
