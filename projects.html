@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://fonts.googleapis.com/css?family=Merriweather:300|Work+Sans:700,800" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+
+        <title>Projects | Muhammad Hamza Habib</title>
+    </head>
+    <body>
+        <div class="d-block p-5">
+                <nav class="navbar navbar-expand-sm fixed-top bg-white" id="dark_bg">
+                    <div class="container-fluid">
+                        <a class="navbar-brand blue-color" href="#">
+                            <h1>Muhammad Hamza Habib</h1>
+                        </a>
+                        <button class="navbar-toggler navbar-light red-color" type="button" data-bs-toggle="collapse" data-bs-target="#NavBar">
+                            <span class="navbar-toggler-icon"> </span>
+                        </button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="NavBar">
+                        <a class="blue-color bg-white nav-link" href="./index.html">Home</a>
+                        <a class="blue-color bg-white nav-link" href="./about.html">AboutMe</a>
+                        <a class="blue-color bg-white nav-link" href="./projects.html">Projects</a>
+                        <a class="blue-color bg-white nav-link" href="./contact.html">SayHi</a>
+                        <a class="blue-color bg-white nav-link" href="./quiz.html">Quiz</a>
+                    </div>
+                </nav>
+            </div>
+
+            <!-- ============ Graphics and visualization ============ -->
+            <div class="d-block p-2 section-heading">
+                <h2> Graphics and Visualization </h2>
+            </div>
+
+            <!-- Procedural Planet -->
+            <div class="d-block p-2 mt-3 about-div">
+                <div class="row">
+                    <div class="col-md-5 mb-3">
+                        <img class="img-fluid project-shot" src="./images/projects/planet-preview.gif" alt="Procedural planet rendered with atmospheric scattering">
+                        <div class="row mt-2 g-2">
+                            <div class="col-4"><img class="img-fluid project-shot" src="./images/projects/planet-orbit.jpg" alt="Procedural planet seen from orbit"></div>
+                            <div class="col-4"><img class="img-fluid project-shot" src="./images/projects/planet-sunset.jpg" alt="Sunset over procedural terrain"></div>
+                            <div class="col-4"><img class="img-fluid project-shot" src="./images/projects/planet-dusk.jpg" alt="Dusk sky over procedural terrain"></div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <h2 class="blue-color"> Procedural Planet with Atmospheric Scattering </h2>
+                        <p class="project-meta"> C++ · OpenGL · GLSL · Solo project </p>
+                        <p class="about-text">
+                            A real-time planet renderer written from scratch. The planet starts as an icosahedron that is subdivided with
+                            spherical interpolation, so vertices stay evenly spread instead of pinching at the poles. Terrain comes from
+                            several layers of 3D Perlin noise, and the sky uses Bruneton and Neyret's precomputed atmospheric scattering,
+                            with single and multiple scattering precomputed on the GPU over several render passes.
+                            An origin-centred camera keeps floating-point error small near the viewer.
+                        </p>
+                        <p class="about-text">
+                            Next, I want to render dense atmospheres like Venus's, where a fixed precomputed atmosphere stops holding up.
+                        </p>
+                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/ProceduralPlanetOpenGL" target="_blank">View code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VolRad -->
+            <div class="d-block p-2 mt-4 about-div">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="blue-color"> VolRad: Volume Rendering for Radiology </h2>
+                        <p class="project-meta"> vtk.js · TypeScript · Senior project, in progress </p>
+                        <p class="about-text">
+                            A web-based volume renderer for PET and CT scans, built with a project partner. Scans can be dragged and dropped
+                            into the viewer, which loads them into one common volume format, and transfer and opacity functions can be
+                            edited interactively. The next step is a language model that turns a radiologist's plain-language request into
+                            visualization settings, so they don't have to tune them by hand.
+                        </p>
+                        <p class="about-text">
+                            Co-supervised by Dr. Muhammad Fareed Zaffar (LUMS) and Dr. Saeed Boorboor (Electronic Visualization Lab, UIC).
+                        </p>
+                    </div>
+                    <div class="col-md-5 mb-3">
+                        <!-- SCREENSHOT NEEDED: VolRad renderer -->
+                        <div class="shot-placeholder ratio ratio-16x9">
+                            <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ray of Dawn -->
+            <div class="d-block p-2 mt-4 about-div">
+                <div class="row">
+                    <div class="col-md-5 mb-3">
+                        <!-- SCREENSHOT NEEDED: Ray of Dawn -->
+                        <div class="shot-placeholder ratio ratio-16x9">
+                            <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <h2 class="blue-color"> Ray of Dawn </h2>
+                        <p class="project-meta"> Unity · C# · CS 452 Computer Graphics </p>
+                        <p class="about-text">
+                            A story-driven adventure game set in a rainy, low-poly sci-fi city. You switch between human and cat form:
+                            as a human you wall-run and double-jump across rooftops, and as a cat you walk on beams of light to solve puzzles.
+                        </p>
+                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/Ray-of-Dawn" target="_blank">Watch the demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============ Machine learning research ============ -->
+            <div class="d-block p-2 mt-5 section-heading">
+                <h2> Machine Learning Research </h2>
+            </div>
+
+            <div class="d-block p-2 mt-3 about-div">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="blue-color"> FedPACE </h2>
+                        <p class="project-meta"> PyTorch · Team project, Advanced Topics in Machine Learning · Unpublished </p>
+                        <p class="about-text">
+                            A change to FedAvg for federated learning when clients hold very different data. Instead of simply averaging
+                            client updates, FedPACE uses an agreement score based on whether clients' updates point the same way, which
+                            reduces conflict between clients. I proposed the sign-agreement idea and co-designed and co-implemented the
+                            method, with experiments on CIFAR-10 and PACS.
+                        </p>
+                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/FedPACE" target="_blank">View code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-block p-2 mt-4 about-div">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="blue-color"> CTLS-GAN </h2>
+                        <p class="project-meta"> Federated learning · Research project · Unpublished </p>
+                        <p class="about-text">
+                            Research on poisoning federated learning with a GAN, done with my senior project partner.
+                            The two of us came up with the idea, built the whole pipeline and tested it.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-block p-2 mt-4 about-div">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="blue-color"> Smaller ML Projects </h2>
+                        <ul class="about-text">
+                            <li>A facial recognition model, deployed with FastAPI and Hugging Face.</li>
+                            <li>A Spotify track genre classifier across 11 genres, built with scikit-learn.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============ Games ============ -->
+            <div class="d-block p-2 mt-5 section-heading">
+                <h2> Games </h2>
+            </div>
+
+            <div class="d-block p-2 mt-3 about-div">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="blue-color"> Time in Gales </h2>
+                        <p class="project-meta"> Unity · C# · Team of 5, which I led · 2024 </p>
+                        <p class="about-text">
+                            A 2.5D third-person sci-fi shooter across three eras. Enemies are driven by finite state machines on top of
+                            Unity's NavMesh, with wave spawning, boss fights, checkpoints and a heat-based weapon system.
+                        </p>
+                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/Time-in-Gales" target="_blank">Watch the demo</a>
+                    </div>
+                    <div class="col-md-5 mb-3">
+                        <!-- SCREENSHOT NEEDED: Time in Gales -->
+                        <div class="shot-placeholder ratio ratio-16x9">
+                            <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-block p-2 mt-4 about-div">
+                <div class="row">
+                    <div class="col-md-5 mb-3">
+                        <!-- SCREENSHOT NEEDED: Nightingales -->
+                        <div class="shot-placeholder ratio ratio-16x9">
+                            <div class="d-flex justify-content-center align-items-center">Screenshot coming soon</div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <h2 class="blue-color"> Nightingales </h2>
+                        <p class="project-meta"> Unity · C# · Solo project </p>
+                        <p class="about-text">
+                            A 2D stealth game where guards are driven by finite-state-machine AI.
+                        </p>
+                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/Nightingales" target="_blank">Watch the demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============ Systems and networking ============ -->
+            <div class="d-block p-2 mt-5 section-heading">
+                <h2> Systems and Networking </h2>
+            </div>
+
+            <div class="d-block p-2 mt-3 about-div">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="blue-color"> Virtual Displays for Linux </h2>
+                        <p class="project-meta"> C · Linux DRM · In progress </p>
+                        <p class="about-text">
+                            A low-level Linux tool that lets phones and tablets act as extra monitors, by creating virtual displays
+                            through the kernel's DRM graphics interface and streaming them to the device.
+                        </p>
+                        <a class="btn btn-secondary text-white" href="https://github.com/humzahabib/space-desk-for-linux" target="_blank">View code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-block p-2 mt-4 mb-5 about-div">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="blue-color"> Networking </h2>
+                        <ul class="about-text">
+                            <li>A link-state routing protocol.</li>
+                            <li>Fault-tolerant peer-to-peer file sharing.</li>
+                            <li>Reliable file transfer over UDP with cumulative acknowledgements.</li>
+                            <li>A client-server chat app in Python.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+    </body>
+</html>
